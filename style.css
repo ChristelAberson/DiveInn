@@ -230,6 +230,20 @@ input[type="text"]:focus {
   flex-direction: column;
   align-items: center;
 }
+.product-photo-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.product-photo {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  object-fit: cover;
+  border: 3px solid #f7faff;
+}
 .basket-indicator {
   position: absolute;
   bottom: 4rem;

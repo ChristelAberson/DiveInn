@@ -52,6 +52,24 @@ const FRUIT_FACTS = {
       "Supports skin health"
     ],
     season: "Peak season from November to March"
+  },
+  zeeappel: {
+    nutrition: {
+      calories: "60 kcal",
+      fiber: "3.2g",
+      vitamin_c: "32% DV"
+    },
+    facts: [
+      "Zeeappels are brilliantly colored sea cucumbers nicknamed sea apples",
+      "They filter feed on microscopic plankton carried by ocean currents",
+      "Chefs love their dramatic presentation on modern seafood platters"
+    ],
+    benefits: [
+      "Packed with marine antioxidants",
+      "Naturally rich in collagen-supporting proteins",
+      "Adds oceanic umami to broths and salads"
+    ],
+    season: "Best enjoyed fresh from late spring to early autumn"
   }
 };
 
